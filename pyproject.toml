@@ -1,0 +1,38 @@
+[project]
+name = "lc-course"
+version = "1.0.0"
+description = "" #TODO: Add a short description of your package
+authors = [{name = "Your Name", email = "your@email.com"}] #TODO: Add your name and email
+requires-python = ">=3.9"
+dynamic = ["optional-dependencies"]
+dependencies = [
+    "alibabacloud-oss-v2>=1.3.0",
+    "dashscope>=1.25.17",
+    "fastapi>=0.128.8",
+    "ipywidgets>=8.1.8",
+    "langchain>=0.3.28",
+    "langchain-community>=0.3.31",
+    "langchain-deepseek>=0.1.4",
+    "langchain-tavily>=0.2.11",
+    "langgraph-checkpoint-postgres>=2.0.25",
+    "langgraph-cli[inmem]>=0.4.3",
+    "notebook>=7.5.6",
+    "openai>=2.33.0",
+    "python-dotenv>=1.2.1",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+# TODO: add your CLI entry points here
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+exclude = ["notebooks*"]
+
+
+
+
+
